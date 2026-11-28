@@ -1,5 +1,10 @@
 {{- /* Stylesheet URL with a content-hash query string, so each deploy busts
-       Cloudflare/browser caches when the file changes. Arg: path under static/. */ -}}
+       Cloudflare/browser caches when the file changes. Arg: path under static/
+       (also mounted into assets/ in hugo.toml so resources.Get can read it and
+       `hugo server` re-renders pages when the CSS changes). */ -}}
 {{- $path := . -}}
-{{- $v := readFile (printf "static/%s" $path) | md5 | truncate 10 "" -}}
-{{- printf "%s?v=%s" (relURL $path) $v -}}
+{{- with resources.Get $path -}}
+  {{- printf "%s?v=%s" (relURL $path) (substr (.Content | md5) 0 10) -}}
+{{- else -}}
+  {{- relURL $path -}}
+{{- end -}}
