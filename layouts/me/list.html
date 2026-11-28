@@ -89,16 +89,6 @@
 
       <h1 id="professional"><span class="num">01</span>Professional</h1>
 
-      {{ if $p.professional_epigraph_quote }}
-      <div class="epigraph">
-        <p>{{ $p.professional_epigraph_quote }}</p>
-        <span class="cite">
-          {{ $p.professional_epigraph_cite }}
-          {{ with $p.professional_epigraph_work }} · <em>{{ . }}</em>{{ end }}
-        </span>
-      </div>
-      {{ end }}
-
       <h2 id="work">Work</h2>
 
       {{ with $p.work_intro }}
@@ -175,16 +165,6 @@
 
       <h2 id="websites">Websites</h2>
 
-      {{ if $p.websites_epigraph_quote }}
-      <div class="epigraph">
-        <p>{{ $p.websites_epigraph_quote }}</p>
-        <span class="cite">
-          {{ $p.websites_epigraph_cite }}
-          {{ with $p.websites_epigraph_work }} · <em>{{ . }}</em>{{ end }}
-        </span>
-      </div>
-      {{ end }}
-
       {{ with $p.websites_intro }}<p>{{ . }}</p>{{ end }}
 
       {{ if $p.websites_links }}
@@ -197,43 +177,6 @@
         {{ end }}
       </ul>
       {{ end }}
-
-      <h2 id="uses-this">Uses This</h2>
-
-      {{ with $p.uses_summary }}
-      <div class="abstract">
-        <div class="label">Summary</div>
-        {{ . | markdownify | safeHTML }}
-      </div>
-      {{ end }}
-
-      <h3>Software</h3>
-
-      {{ with $p.software_intro }}
-      <p class="dropcap" style="position:relative;">
-        {{ . | markdownify | safeHTML }}
-        {{ if $p.software_sidenote_2 }}<span class="snref" data-n="2">²</span>{{ end }}
-      </p>
-      {{ end }}
-
-      {{ with $p.software_sidenote_2 }}
-      <aside class="sidenote" style="top:0;">
-        <span style="color:var(--accent-ink);font-weight:500;">2</span>
-        {{ . }}
-      </aside>
-      {{ end }}
-
-      {{ if $p.software_stack }}
-      <dl class="stack">
-        {{ range $p.software_stack }}
-        <dt>{{ .dt }}</dt>
-        <dd>{{ .dd | markdownify | safeHTML }}</dd>
-        {{ end }}
-      </dl>
-      {{ end }}
-
-      <h3>Hardware</h3>
-      {{ with $p.hardware_para }}<p>{{ . | markdownify | safeHTML }}</p>{{ end }}
 
     </article>
   </div>
@@ -248,35 +191,80 @@
 
       <h1 id="personal"><span class="num">02</span>Personal</h1>
 
-      {{ if $p.personal_epigraph_quote }}
-      <div class="epigraph">
-        <p>{{ $p.personal_epigraph_quote }}</p>
-        <span class="cite">
-          {{ $p.personal_epigraph_cite }}
-          {{ with $p.personal_epigraph_work }} · <em>{{ . }}</em>{{ end }}
-        </span>
+      <!-- Home -->
+      {{ if $p.home_para_1 }}
+      <h2 id="home" class="life-stage-heading">
+        <span class="ls-period chip--word">{{ $p.home_chip }}</span>
+        {{ $p.home_heading }}
+      </h2>
+      <p class="dropcap">{{ $p.home_para_1 | markdownify | safeHTML }}</p>
+      {{ with $p.home_para_2 }}<p>{{ . | markdownify | safeHTML }}</p>{{ end }}
+      {{ with $p.home_languages }}
+      <div class="ledger">
+        {{ range . }}
+        <div class="ledger-row">
+          <span class="ledger-label">{{ .label }}</span>
+          <span class="ledger-value">{{ .text | markdownify | safeHTML }}</span>
+        </div>
+        {{ end }}
+      </div>
+      {{ end }}
+      {{ end }}
+
+      <!-- Drawing -->
+      {{ if $p.drawing_para_1 }}
+      <h2 id="drawing" class="life-stage-heading">
+        <span class="ls-period chip--word">{{ $p.drawing_chip }}</span>
+        {{ $p.drawing_heading }}
+      </h2>
+      <p class="dropcap">{{ $p.drawing_para_1 | markdownify | safeHTML }}</p>
+      {{ with $p.drawing_para_2 }}<p>{{ . | markdownify | safeHTML }}</p>{{ end }}
+      {{ with $p.drawing_figure }}
+      <figure class="fullwidth-figure">
+        <img src="{{ replace .src "/image/upload/" "/image/upload/w_2000,q_auto,f_auto/" }}" alt="{{ .alt }}" loading="lazy"/>
+        {{ with .caption }}<figcaption>{{ . }}</figcaption>{{ end }}
+      </figure>
+      {{ end }}
+      {{ with $p.drawing_after }}<p class="after-figure">{{ . | markdownify | safeHTML }}</p>{{ end }}
+      {{ end }}
+
+      <!-- Running -->
+      {{ if $p.running_para }}
+      <h2 id="running" class="life-stage-heading">
+        <span class="ls-period chip--word">{{ $p.running_chip }}</span>
+        {{ $p.running_heading }}
+      </h2>
+      <p class="dropcap">{{ $p.running_para | markdownify | safeHTML }}</p>
+      {{ end }}
+
+      <!-- Films & music -->
+      {{ if $p.films_para_1 }}
+      <h2 id="films-music" class="life-stage-heading">
+        <span class="ls-period chip--word">{{ $p.films_chip }}</span>
+        {{ $p.films_heading }}
+      </h2>
+      <div class="media-split media-split--poster">
+        {{ with $p.films_poster }}
+        <figure class="media-split-figure">
+          <img src="{{ replace .src "/image/upload/" "/image/upload/w_660,q_auto,f_auto/" }}" alt="{{ .alt }}" loading="lazy"/>
+          {{ with .caption }}<figcaption>{{ . }}</figcaption>{{ end }}
+        </figure>
+        {{ end }}
+        <div class="media-split-text">
+          <p>{{ $p.films_para_1 | markdownify | safeHTML }}</p>
+          {{ with $p.films_para_2 }}<p>{{ . | markdownify | safeHTML }}</p>{{ end }}
+        </div>
       </div>
       {{ end }}
 
-      {{ if $p.editorial_image }}
-      <div class="editorial-split">
-        <div class="split-img">
-          <img src="{{ $p.editorial_image }}" alt="{{ $p.editorial_image_alt | default "" }}" loading="lazy"/>
-        </div>
-        <div class="split-text">
-          {{ with $p.editorial_kicker }}<div class="split-kicker">{{ . }}</div>{{ end }}
-          {{ with $p.editorial_quote }}<p class="split-quote">{{ . }}</p>{{ end }}
-          {{ with $p.editorial_body }}<p class="split-body">{{ . | markdownify | safeHTML }}</p>{{ end }}
+      <!-- Smoot fact -->
+      {{ with $p.smoot_text }}
+      <div class="ledger ledger--roomy">
+        <div class="ledger-row">
+          <span class="ledger-label">{{ $p.smoot_label }}</span>
+          <span class="ledger-value">{{ . | markdownify | safeHTML }}</span>
         </div>
       </div>
-      {{ end }}
-
-      {{ with $p.personality_para_1 }}
-      <p class="dropcap">{{ . | markdownify | safeHTML }}</p>
-      {{ end }}
-
-      {{ with $p.personality_para_2 }}
-      <p>{{ . | markdownify | safeHTML }}</p>
       {{ end }}
 
       <!-- Life Stage: Mang'u High School -->
@@ -288,7 +276,6 @@
       <p class="dropcap">{{ $p.mangu_intro | markdownify | safeHTML }}</p>
       {{ with $p.mangu_para_2 }}<p>{{ . | markdownify | safeHTML }}</p>{{ end }}
       {{ with $p.mangu_para_3 }}<p>{{ . | markdownify | safeHTML }}</p>{{ end }}
-      {{ with $p.mangu_para_4 }}<p>{{ . | markdownify | safeHTML }}</p>{{ end }}
       {{ end }}
 
       <!-- Life Stage: Baret Scholars -->
@@ -297,9 +284,18 @@
         {{ with $p.baret_period }}<span class="ls-period">{{ . }}</span>{{ end }}
         Baret Scholars
       </h2>
-      <p class="dropcap">{{ $p.baret_intro | markdownify | safeHTML }}</p>
+      <div class="media-split media-split--photo">
+        {{ with $p.baret_figure }}
+        <figure class="media-split-figure">
+          <img src="{{ replace .src "/image/upload/" "/image/upload/w_900,q_auto,f_auto/" }}" alt="{{ .alt }}" loading="lazy"/>
+          {{ with .caption }}<figcaption>{{ . }}</figcaption>{{ end }}
+        </figure>
+        {{ end }}
+        <div class="media-split-text">
+          <p class="dropcap">{{ $p.baret_intro | markdownify | safeHTML }}</p>
+        </div>
+      </div>
       {{ with $p.baret_para_2 }}<p>{{ . | markdownify | safeHTML }}</p>{{ end }}
-      {{ with $p.baret_para_3 }}<p>{{ . | markdownify | safeHTML }}</p>{{ end }}
       {{ end }}
 
       <!-- Fragile World Project Card -->
@@ -314,47 +310,29 @@
       </div>
       {{ end }}
 
-      <!-- Photo Gallery -->
-      {{ if $p.gallery }}
+      <!-- A few frames: every image moment, earliest first -->
+      {{ $frames := slice }}
+      {{ range $m := sort $moments "Date" "asc" }}
+        {{ $src := $m.Params.image | default "" }}
+        {{ if and $src (not (findRE `(?i)\.(mp4|webm)(\?.*)?$` $src)) }}
+          {{ $frames = $frames | append $m }}
+        {{ end }}
+      {{ end }}
+      {{ if $frames }}
       <div class="gallery-section">
         <div class="gallery-label">
-          <span>A few frames</span>
+          <span>A few frames · from the moments archive</span>
           <span class="gl"></span>
-          <span style="font-size:.65rem;">scroll →</span>
+          <a class="gallery-all no-icon" href="{{ "moments/" | relURL }}">All {{ len $moments }} moments →</a>
         </div>
-        <div class="gallery-scroll" role="region" aria-label="Photo gallery — scroll horizontally">
-          {{ range $p.gallery }}
-          <div class="gallery-item">
-            {{ if .image }}
-              <img src="{{ .image }}" alt="{{ .alt | default "" }}" loading="lazy"/>
-            {{ else if .placeholder }}
-              <div class="gallery-placeholder">{{ .placeholder }}</div>
-            {{ end }}
-            {{ with .caption }}<div class="g-cap">{{ . }}</div>{{ end }}
-          </div>
+        <div class="gallery-scroll" role="region" tabindex="0" aria-label="Photos from the moments archive, scroll horizontally">
+          {{ range $frames }}
+          <a class="gallery-item no-icon" href="{{ .RelPermalink }}">
+            <img src="{{ replace .Params.image "/image/upload/" "/image/upload/c_fill,ar_4:5,w_720,g_auto,q_auto,f_auto/" }}" alt="{{ .Params.image_alt | default .Title }}" loading="lazy"/>
+            <span class="g-cap">{{ .Params.caption_short | default .Title }}</span>
+          </a>
           {{ end }}
         </div>
-      </div>
-      {{ end }}
-
-      {{ if $p.funfact_badge }}
-      <div class="funfact">
-        <div class="badge">
-          {{ $p.funfact_badge }}
-          {{ with $p.funfact_badge_label }}<small>{{ . }}</small>{{ end }}
-        </div>
-        <p>{{ $p.funfact_text | markdownify | safeHTML }}</p>
-      </div>
-      {{ end }}
-
-      {{ if $p.values }}
-      <div class="values-strip">
-        {{ range $p.values }}
-        <div>
-          <div class="vk">{{ .key }}</div>
-          <div class="vv">{{ .value }}</div>
-        </div>
-        {{ end }}
       </div>
       {{ end }}
 

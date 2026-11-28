@@ -29,10 +29,6 @@ meta_first_written_label: "~1y"
 lede: "This page is about *me* — professionally and personally. For the site's philosophy, design stack, and changelog, see the [About This Site](/site) page."
 
 # ── §01 PROFESSIONAL ──────────────────────────────────────────────────────
-professional_epigraph_quote: "The reader lives faster than life, the writer lives slower."
-professional_epigraph_cite: "James Richardson"
-professional_epigraph_work: "Vectors 3.0"
-
 work_intro: >
   I am a **GTM engineer, product manager, and developer** — in that order on a good day,
   reversed on a deadline. I work out of [Nairobi, Kenya](https://en.wikipedia.org/wiki/Nairobi),
@@ -67,7 +63,6 @@ work_para_3: >
   of the [Oxbridge AI X Challenge](https://oxbridgeaix.com), which remains one of the better proxy
   signals I have encountered for whether a team is building something real versus performing the
   idea of building something.
-
 
 work_para_3b: >
   Before that, from September 2023 to August 2024, I was a blockchain developer intern at
@@ -140,12 +135,6 @@ resume_download_url: "/resume/Denis_K_Mwangangi_Resume.pdf"
 resume_updated: "April 2026"
 
 # ── WEBSITES ──────────────────────────────────────────────────────────────
-websites_epigraph_quote: >
-  "I don't speak," Bijaz said. "I operate a machine called language.
-  It creaks and groans, but is mine own."
-websites_epigraph_cite: "Frank Herbert"
-websites_epigraph_work: "Dune Messiah"
-
 websites_intro: "Accounts that are actually mine — anything else claiming to be me is not:"
 websites_links:
   - label: "GitHub"
@@ -164,143 +153,111 @@ websites_links:
     url: "/highlights"
     note: "what I've read, watched, or listened to this week"
 
-# ── USES THIS ─────────────────────────────────────────────────────────────
-uses_summary: >
-  Plain-text files, a text editor, a quiet room, and good headphones.
-  This site is built with [Hugo](https://gohugo.io), version-controlled in git,
-  set in Charter (body) and Cooper Hewitt (headings) — both chosen for longevity over novelty.
-
-software_intro: >
-  I write and think in [Neovim](https://neovim.io)
-  against a plain Hugo tree that rebuilds this site on every save.
-  Notes live in an Obsidian vault, synced via git.
-  Design work happens in Figma for anything shared, and a Muji B5 notebook for anything private.
-
-software_sidenote_2: >
-  My config is embarrassingly small.
-  The best dotfiles are the ones you can read in ten seconds.
-
-software_stack:
-  - dt: "Editor"
-    dd: "Neovim · minimal config · [dotfiles on GitHub](https://github.com/Mwangangi1978)"
-  - dt: "Site"
-    dd: "Hugo + Charter & Cooper Hewitt · hosted on Vercel"
-  - dt: "Writing"
-    dd: "Markdown in plain files · iA Writer on mobile"
-  - dt: "Design"
-    dd: "Figma (shared work) · pencil + notebook (private)"
-  - dt: "Notes"
-    dd: "Obsidian vault · synced via git · nothing proprietary"
-  - dt: "Reading"
-    dd: "reMarkable 2 for papers · paper books for everything else"
-  - dt: "Mail"
-    dd: "Fastmail · batched replies once a day"
-  - dt: "GTM / Data"
-    dd: "dbt · BigQuery · Segment · custom dashboards"
-
-hardware_para: >
-  A MacBook Pro for travel, a home Linux desktop for anything RAM-hungry,
-  a second monitor in portrait orientation for long-form reading,
-  a mechanical keyboard, a trackball, and a pair of battered Sony WH-1000XM4s
-  that have lived through two continents and one very long flight to Kathmandu.
-
 # ── §02 PERSONAL ──────────────────────────────────────────────────────────
-personal_epigraph_quote: >
-  Behind a remarkable scholar one often finds a mediocre man,
-  and behind a mediocre artist, often, a remarkable man.
-personal_epigraph_cite: "Friedrich Nietzsche"
-personal_epigraph_work: "Beyond Good & Evil §137"
 
-editorial_image: "/images/about/kathmandu.jpg"
-editorial_image_alt: "Denis with a Buddhist monk in Kathmandu"
-editorial_kicker: "Kathmandu · sometime in the mountains"
-editorial_quote: "I am quiet by default and loud on paper."
-editorial_body: >
-  I am a Kenyan writer and developer who takes watercolor seriously enough to be mediocre at it.
-  I find *seriousness* relaxing and *irony* exhausting. I believe most things get better with
-  one more revision, and most meetings get better with one fewer attendee.
+# Home
+home_chip: "Home"
+home_heading: "Githurai 45 and Kitui"
+home_para_1: >
+  I grew up in Githurai 45, on the northern edge of Nairobi. Both my grandmothers live in Kitui,
+  where they farm. I have had the same barber since I was eight.
+home_para_2: "I speak three languages, and each one belongs to different people:"
+home_languages:
+  - label: "Kamba"
+    text: "with my extended family"
+  - label: "Swahili"
+    text: "with friends"
+  - label: "English"
+    text: "at work"
 
-# General personal intro
-personality_para_1: >
-  I keep a small number of tabs open and a large number of notes open. I am suspicious of takes
-  that arrive pre-formatted, and I prefer the long tail of small honest work to one big flashy
-  commission. I will say less than you expect in a meeting and send you a three-page follow-up
-  in the morning. I find that most things worth knowing take longer to know than people are willing
-  to admit, and I am trying to be one of the people who is willing to admit it.
+# Drawing
+drawing_chip: "Drawing"
+drawing_heading: "Pencil first, then watercolour"
+drawing_para_1: >
+  I have drawn since I was a kid. Watercolour came later, during my Baret year, from fellows who
+  taught with drawings as much as with words. One of them, [Sophie Kreutz](https://www.sophiekreutz.com/),
+  got me to try it and lent me some of her paints and brushes.
+drawing_para_2: >
+  On our culture fellowship in Marrakech, we went out each day with a set of prompts, answered them
+  in drawings, and talked the drawings through in the evening. Each of us had a focus. Mine was
+  *zellige*, the cut-tile mosaics on Moroccan walls and fountains. On demo day I laid out paper tiles
+  I had drawn, each one holding something I had heard or learned about zellige and about Morocco.
+  It is still one of my favourite parts of that year.
+drawing_figure:
+  src: "https://res.cloudinary.com/dxboziyz7/image/upload/v1795894854/WhatsApp_Image_2026-11-28_at_22.37.03_tx3h74.jpg"
+  alt: "Denis crouching on a tiled courtyard floor in Marrakech at night, arranging his hand-drawn paper zellige tiles in front of seated fellows"
+  caption: "Marrakech · demo day, laying out the paper tiles"
+drawing_after: "The sketches I have kept are on the [watercolour page](/watercolor)."
 
-personality_para_2: >
-  I am interested in how knowledge compounds over time — which is why this site exists.
-  I believe in public thinking, in tools that outlast platforms, and in the kind of reading
-  that changes the way you see a sentence. Some debts I am proud to carry:
-  [Gwern Branwen](https://gwern.net), [Matthew Butterick](https://practicaltypography.com),
-  every librarian I have argued with, and my grandmother — who read more than anyone I have met
-  and said less about it than anyone I know.
+# Running
+running_chip: "Running"
+running_heading: "Walks, then jogs, then runs"
+running_para: >
+  Running started as getting back on my feet after Guillain-Barré Syndrome. First walks, then jogs,
+  and as my strength came back, runs, as often as I could manage. The photo at the top of this page
+  is from the first race I finished: 21km.
+
+# Films & music
+films_chip: "Films & Music"
+films_heading: "Wong Kar-wai and J. Cole"
+films_poster:
+  src: "https://res.cloudinary.com/dxboziyz7/image/upload/v1795895260/chungking_zb46yg.jpg"
+  alt: "Poster for Chungking Express (1994), directed by Wong Kar-wai"
+  caption: "Chungking Express (1994)"
+films_para_1: >
+  My favourite director is Wong Kar-wai, and my favourite film is *Chungking Express*. It is a
+  realistic love story, shot in extremely vivid colour, and when it ends there is always more to
+  watch: *Days of Being Wild* and *In the Mood for Love* complete the unofficial trilogy.
+films_para_2: >
+  Most of what I listen to is J. Cole. I would play someone "2Face" and then "Love Yourz", one
+  after the other. Together they show how unequal life is, and that you should still love what
+  you have anyway.
+
+# Smoot fact (one ledger row)
+smoot_label: "1 Smoot"
+smoot_text: >
+  I am exactly one [Smoot](https://en.wikipedia.org/wiki/Smoot) tall: 5′7″ (170.18 cm), the unit
+  MIT students used in 1958 to measure the Harvard Bridge with Oliver Smoot, at 364.4 Smoots ±1 ear.
+  I am 1 Denis ± 0 ears.
 
 # ── LIFE STAGE: MANG'U ────────────────────────────────────────────────────
 mangu_period: "2019–2022"
 
 mangu_intro: >
   Before any of this, there was **Mang'u High School** — an all-boys Catholic boarding school
-  in [Thika, Kenya](https://en.wikipedia.org/wiki/Thika), about 45 kilometres north of Nairobi,
-  with a reputation for academic intensity that is deserved and a reputation for character-building
-  that I understand more now than I did while it was happening. I spent four years inside its
-  walls and came out different in ways I am still mapping.
+  in [Thika, Kenya](https://en.wikipedia.org/wiki/Thika), with a reputation for academic intensity
+  that is deserved and a reputation for character-building that I understand more now than I did
+  while it was happening.
 
 mangu_para_2: >
-  I was **class prefect** — a role that teaches you more about negotiation and institutional politics
-  than any case study, and one that carries you through situations no textbook adequately covers.
-  Managing competing personalities across a boarding school cohort, mediating between students and
-  administration, maintaining the fiction of order in spaces where order is always partly a social
-  agreement — it was the first time I had formal accountability for people who did not report to me
-  by choice. The distinction matters more than it sounds. Voluntary compliance is easy. The other
-  kind is where you find out what kind of person you are.
-
-mangu_para_3: >
   More significant, in retrospect, was my time as **co-chair of the Welfare Society**. Classmates
   were being sent home over unpaid fees, and the society's canteen was losing money. A friend and I
   moved over from the entrepreneurship club to turn it around with what we had: leftover supplies
   sold by word of mouth, then mandazis from the school cooks, until the school gave us a space and
   student volunteers ran it. Over three years the canteen paid about **$30,000** in fees for more
-  than 50 students, and none of them had to work for it or be named. It still runs under the
-  students we handed it to. It was the first time I built something that mattered to people who
-  were not me — and the first time I understood the difference between organizing *for* people
-  and organizing *with* them. That distinction has shaped how I think about product work more
-  than almost anything else I have done since.
+  than 50 students. It still runs under the students we handed it to.
 
-mangu_para_4: >
+mangu_para_3: >
   I left Mang'u with a **KCSE mean grade of A** (81 of 84 points), one of 1,146 students in the
-  country to score an A that year. I mention this not to perform credentials but because it remains
-  the clearest evidence I have that I am capable of sustained effort on things I find genuinely
-  hard. The work ethic from those years is, I think, the most durable thing the school gave me,
-  more durable than any specific piece of knowledge, and far more useful than the uniform.
+  country to score an A that year.
 
 # ── LIFE STAGE: BARET SCHOLARS ────────────────────────────────────────────
 baret_period: "2024–2025"
 
+baret_figure:
+  src: "https://res.cloudinary.com/dxboziyz7/image/upload/v1795895575/DSC02140_2_1_xqwn6b.jpg"
+  alt: "Denis smiling beside a Buddhist nun in a red robe, in front of potted flowers in Kathmandu"
+  caption: "Kathmandu, Nepal"
+
 baret_intro: >
-  **Baret Scholars** is a competitive global gap-year fellowship — roughly twenty fellows selected
-  from thousands of applicants each cycle — for people who want to spend a year doing serious
-  interdisciplinary work at the intersection of technology, policy, and culture. The selection process
-  involves writing essays about what you think is broken about the world and why you are possibly the
-  person to help fix it. I was not entirely sure I believed my own argument when I submitted mine.
-  I was awarded a **merit scholarship of $90,000**, which I am grateful for and will not pretend otherwise.
+  **Baret Scholars** is a gap-year fellowship for people who want to spend a year on serious
+  interdisciplinary work in technology, policy and culture. I was awarded a **merit scholarship
+  of $90,000**, which I am grateful for and will not pretend otherwise.
 
 baret_para_2: >
-  The fellowship turned out to be one of the more clarifying experiences of my life. We lived and
-  studied in seven countries (the US, Brazil, Italy, Morocco, Rwanda, Nepal and China), spent time
-  at universities I had only read about, and found ourselves repeatedly
-  in rooms full of people who had thought deeply about problems I was only beginning to understand.
-  The most valuable part was not the credential or the travel — it was the intellectual environment:
-  a cohort of people who were each genuinely strange in their own specific way and had somehow agreed
-  to think together anyway. Interdisciplinary work is hard. It requires trusting that someone whose
-  domain is completely foreign to yours is asking an important question, even when you do not yet
-  understand why. Baret was the first place I practiced that kind of trust seriously.
-
-baret_para_3: >
-  The friendships from that year have a particular texture. They were formed in a kind of intensity —
-  shared rooms, shared arguments, shared disorientation in new cities — that makes small talk feel like
-  a foreign language afterwards. Some of my closest collaborators today are people I met that year.
-  Including the people I am building *The Fragile World* with.
+  We lived and studied in seven countries: the US, Brazil, Italy, Morocco, Rwanda, Nepal and China.
+  Some of my closest collaborators today are people I met that year, including the two I built
+  *The Fragile World* with.
 
 # ── FRAGILE WORLD PROJECT ─────────────────────────────────────────────────
 fragile_world_kicker: "Open Beta · Built with Baret friends"
@@ -311,43 +268,6 @@ fragile_world_body: >
   I cannot describe it better than the site does, so I will just say: go play it.
 fragile_world_url: "https://www.thefragile.world/"
 fragile_world_url_label: "Play the open beta →"
-
-# ── GALLERY ───────────────────────────────────────────────────────────────
-# Images are loaded from iCloud shared album links (no local files needed).
-# To add a photo from iCloud:
-#   1. Open iCloud Photos → select a photo → Share → Copy iCloud Link
-#   2. Visit that link in a browser, right-click the image → Copy Image Address
-#   3. Paste the direct URL below as the `image:` value
-gallery:
-  - image: "/images/about/kathmandu.jpg"
-    alt: "With a Buddhist monk, Kathmandu"
-    caption: "Kathmandu, Nepal"
-  - image: "/images/about/film-set.jpg"
-    alt: "Film set — halftone photograph"
-    caption: "Film set · on location"
-  - placeholder: "Baret · 2024–25"
-    caption: "Fellowship year"
-  - placeholder: "Nairobi · 2024"
-    caption: "City frame"
-  - placeholder: "Mang'u · 2022"
-    caption: "Graduation"
-
-# ── VALUES & FUN FACTS ────────────────────────────────────────────────────
-values:
-  - key: "Values"
-    value: "Patience. Specificity. Friends over followers. Tools over platforms."
-  - key: "Allergies"
-    value: "Vagueness disguised as vision. Urgency disguised as importance. LinkedIn voice."
-  - key: "Currently into"
-    value: "Internal tooling. Watercolor gouache. Long walks. Nairobi's quieter neighbourhoods."
-
-funfact_badge: "1"
-funfact_badge_label: "Smoot"
-funfact_text: >
-  *Fun fact.* I am exactly one [Smoot](https://en.wikipedia.org/wiki/Smoot) tall —
-  5′7″ (170.18 cm) — the unit defined by Oliver R. Smoot in 1958 when his MIT fraternity
-  measured the Harvard Bridge in *Smoots ±1 ear*. The bridge is 364.4 Smoots long.
-  I am 1 Denis ± 0 ears.
 
 # ── §03 CONTACT ───────────────────────────────────────────────────────────
 contact_intro: >
@@ -375,8 +295,6 @@ contact_cta_label: "Write me an email"
 backlinks:
   - title: "Now"
     url: "/now"
-  - title: "Uses This"
-    url: "#uses-this"
   - title: "Site"
     url: "/site"
   - title: "Highlights"
