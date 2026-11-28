@@ -1,6 +1,6 @@
 {{ define "stylesheets" }}
-  <link rel="stylesheet" href="{{ "css/articles.css" | relURL }}">
-  <link rel="stylesheet" href="{{ "css/site.css" | relURL }}">
+  <link rel="stylesheet" href="{{ partial "css-url.html" "css/articles.css" }}">
+  <link rel="stylesheet" href="{{ partial "css-url.html" "css/site.css" }}">
 {{ end }}
 
 {{ define "main" }}

@@ -52,7 +52,7 @@
   <meta name="twitter:description" content="{{ $description }}">
   <meta name="twitter:image"       content="{{ $image }}">
 
-  <link rel="stylesheet" href="{{ "css/style.css" | relURL }}">
+  <link rel="stylesheet" href="{{ partial "css-url.html" "css/style.css" }}">
   {{ block "stylesheets" . }}{{ end }}
   
   <!-- Vercel Web Analytics -->

@@ -5,11 +5,11 @@
   <title>{{ .Title }}</title>
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
-  <link rel="stylesheet" href="{{ "css/style.css" | relURL }}">
-  <link rel="stylesheet" href="{{ "css/blog.css" | relURL }}">
-  <link rel="stylesheet" href="{{ "css/indexpage.css" | relURL }}">
-    <link rel="stylesheet" href="{{ "css/homepage.css" | relURL }}">
-  <link rel="stylesheet" href="{{ "css/highlights.css" | relURL }}">
+  <link rel="stylesheet" href="{{ partial "css-url.html" "css/style.css" }}">
+  <link rel="stylesheet" href="{{ partial "css-url.html" "css/blog.css" }}">
+  <link rel="stylesheet" href="{{ partial "css-url.html" "css/indexpage.css" }}">
+    <link rel="stylesheet" href="{{ partial "css-url.html" "css/homepage.css" }}">
+  <link rel="stylesheet" href="{{ partial "css-url.html" "css/highlights.css" }}">
 </head>
 
 <body class="landing-page">

@@ -1,0 +1,5 @@
+{{- /* Stylesheet URL with a content-hash query string, so each deploy busts
+       Cloudflare/browser caches when the file changes. Arg: path under static/. */ -}}
+{{- $path := . -}}
+{{- $v := readFile (printf "static/%s" $path) | md5 | truncate 10 "" -}}
+{{- printf "%s?v=%s" (relURL $path) $v -}}
