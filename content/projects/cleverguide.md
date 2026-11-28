@@ -1,8 +1,8 @@
 ---
 title: "CleverGuide"
-date: 2026-02-14T09:00:00+03:00
-lastmod: 2026-02-14T09:00:00+03:00
-status: published
+date: 2025-06-01T09:00:00+03:00
+lastmod: 2026-11-28T09:00:00+03:00
+status: complete
 category: product
 image: "/images/projects/CleverGuide.png"
 image_contain: true
@@ -10,7 +10,7 @@ image_contain: true
 
 ## Overview
 
-[CleverGuide](#) is an AI-powered education consulting platform designed to act as an intelligent compass for globally-minded families navigating complex, longitudinal educational pathways.
+CleverGuide is a planning tool for internationally minded families. Instead of producing a one-off college list, it helps parents map their children's education over years, across school systems and countries. I was its associate product manager, part-time, from June to October 2025, working with the founder and a team of six.
 
 ## Demo
 
@@ -20,18 +20,18 @@ image_contain: true
 
 ## The problem
 
-The EdTech space is saturated with transactional admissions bots and one-time ranking engines that fail to address the nuance of long-term planning. Families needed a platform that offered deep system translation, pathway clarification, and structured decision support—an infrastructure to manage educational uncertainty over time.
+Most admissions tools answer one question at one moment, such as which colleges to apply to. The families CleverGuide spoke with were dealing with something longer: moving between school systems, working out how early choices limit later options, and deciding when each decision has to be made. Nothing we found kept track of that over years.
 
-## What I built
+## What I did
 
-- **Market Validation:** As the Go-To-Market (GTM) Engineering Lead, I managed the transition of the MVP from internal development into an active, data-driven market validation phase.
-- **Product Scoping:** Refined the product scope to focus heavily on comprehensive university roadmaps rather than generic chatbot features.
-- **Workflow & UI:** Updated the hypothesis dashboard, integrated time-tracking, and refined UI mockups to effectively scale expert-level guidance.
-- **Research & Iteration:** Drove product iterations based directly on user research calls, ensuring the platform was positioned as a strategic framework rather than a simple search tool.
+- **Sprint planning:** Ran planning for a team of six and wrote the technical documentation the engineers built from.
+- **Scope:** Pushed the product toward long-term university roadmaps and away from general chatbot features.
+- **Research:** Turned findings from parent and educator interviews into roadmap changes, and kept the hypothesis dashboard current.
+- **Interface:** Revised the UI mockups and added time-tracking to the team's workflow.
 
 ## Outcome
 
-CleverGuide successfully moved out of the MVP stage and into active validation, proving its value as a nuanced system translator for international education. The strength of the platform's infrastructure and positioning helped us reach the semifinals of the Oxbridge AI X Challenge.
+When I left in October 2025, the MVP had moved from internal testing into trials with families. The team reached the semifinals of the Oxbridge AI X Challenge.
 
 ## Stack
 

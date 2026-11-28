@@ -10,7 +10,7 @@ hero_meta:
     value: "in progress"
     italic: true
   - key: "Updated"
-    value: "Apr 2026"
+    value: "Nov 2026"
     date: true
 
 # ── PAGE META STRIP ───────────────────────────────────────────────────────
@@ -25,7 +25,6 @@ meta_tags:
     url: "#"
 meta_first_written: "2025-03-14"
 meta_first_written_label: "~1y"
-meta_backlinks: "12"
 
 lede: "This page is about *me* — professionally and personally. For the site's philosophy, design stack, and changelog, see the [About This Site](/site) page."
 
@@ -38,11 +37,12 @@ work_intro: >
   I am a **GTM engineer, product manager, and developer** — in that order on a good day,
   reversed on a deadline. I work out of [Nairobi, Kenya](https://en.wikipedia.org/wiki/Nairobi),
   mostly remotely, mostly on things that sit at the intersection of product, growth, and the
-  mechanics of how software actually reaches people. Right now I am GTM Engineering Lead at
-  [Tison.io](https://tison.io) — a company building across African markets — which in practice
-  means I am the person who figures out how to get the product in front of the right people
-  across five countries, and then builds the internal machinery to make that repeatable.
-  The title sounds important. The work is humbling.
+  mechanics of how software actually reaches people. Right now I am a GTM engineer at
+  [Tison.io](https://tison.io), a growth consultancy in Nairobi, on a one-year placement through
+  the Mastercard Foundation Associates Program. In practice I build sales pipelines for early-stage
+  startups (six so far, in the US, Europe and Africa): tools that find leads, fill in what is
+  publicly known about them, and score which companies look ready to buy, so the sales team knows
+  who to call first. The title sounds important. The work is humbling.
 
 work_sidenote_1: >
   GTM engineering sits at the intersection of product, data, and growth —
@@ -51,72 +51,90 @@ work_sidenote_1: >
   and internal tools that quietly save salespeople from spreadsheets.
 
 work_para_2: >
-  The work is genuinely hard to describe at dinner parties. *GTM engineering* is not a role most
+  The work is hard to describe at dinner parties. *GTM engineering* is not a role most
   people have encountered, and the honest version is that it sits somewhere between a data engineer,
   a product manager, and a growth operator — minus the evangelical optimism of the last one. I build
   internal tooling. I write dashboards that surface what matters and hide what does not. I work directly
   with founders on how to position and sell products that are technically interesting but hard to explain
-  to a normal person. I have done this across five African countries, and I am still learning what I
+  to a normal person. I have done this for six startups so far, and I am still learning what I
   do not know. That part I do not expect to change.
 
 work_para_3: >
-  Before the current role, I led a team of six as **Product Manager at Clever Guide AI × Tison.io**,
-  a startup that advanced to the semifinals of the [Oxbridge AI X Challenge](https://oxbridgeaix.com) —
-  which remains one of the better proxy signals I have encountered for whether a team is building
-  something real versus performing the idea of building something. Before that, I worked on blockchain
-  infrastructure at [Tally XYZ](https://tally.xyz), directing a team of four interns to build a
-  notifications manager web app that improved user engagement by 40%, reporting directly to the CTO.
-  At an early-stage DAO tooling company, that title meant I also ran standup, wrote the changelog,
-  and broke production at least twice — the second time more instructively than the first.
+  Before this, I was an **associate product manager at CleverGuide**, part-time from June to
+  October 2025. CleverGuide is building a planner that helps parents map their children's education
+  across school systems and years. I ran sprint planning and wrote the technical documentation for
+  a team of six, and worked with the founder on what to build next. The team reached the semifinals
+  of the [Oxbridge AI X Challenge](https://oxbridgeaix.com), which remains one of the better proxy
+  signals I have encountered for whether a team is building something real versus performing the
+  idea of building something.
+
+
+work_para_3b: >
+  Before that, from September 2023 to August 2024, I was a blockchain developer intern at
+  [Tally](https://tally.xyz), a New York company whose app let DAOs (online communities that
+  hold shared funds and decide by vote) run their proposals and votes. I led a team of four
+  interns building an API that tells members about new proposals by email and on their forums;
+  voting on proposals rose 40% after it launched. I reported to the CTO. At an early-stage
+  company, that title meant I also ran standup, wrote the changelog, and broke production at
+  least twice — the second time more instructively than the first. Tally shut down in March 2026;
+  its governance app lives on as Cactus.
 
 work_para_4: >
-  I have also shipped a smart contract generator at [Birble AI](https://birble.win/) — a tool
-  that let non-technical users create Solidity contracts via a clean UI, with Ethereum best practices
-  enforced under the hood — and engineered a TensorFlow model at Fitcheck AI that extracted body
-  measurements from customer images to reduce clothing returns. Both were short stints. Both left
-  marks that show up in how I think about user experience for things that are technically hard.
-  The pattern I keep returning to is the same one: take something that currently requires expertise
-  to use, and quietly remove that requirement. Everything else is detail.
+  In 2024 I also had two short internships. At [Birble AI](https://birble.win/) I worked on a
+  smart contract generator that takes a plain-language request and returns Solidity code limited
+  to patterns already known to be safe. At Fitcheck AI I built a TensorFlow model that estimates
+  body measurements from customer photos and videos, so online shoppers pick the right size and
+  send less back. Both were short stints. Both left marks that show up in how I think about user
+  experience for things that are technically hard. The pattern I keep returning to is the same one:
+  take something that currently requires expertise to use, and quietly remove that requirement.
+  Everything else is detail.
 
 # Career timeline — edit period/title/org/desc as roles change
 career_timeline:
-  - period: "2025 – Now"
-    title: "GTM Engineering Lead"
-    org: "Tison.io · Nairobi / Remote"
+  - period: "Jul 2026 – Now"
+    title: "GTM Engineer"
+    org: "Tison.io · Nairobi"
     desc: >
-      Spearheading go-to-market engineering across 5 African countries. Building technical systems
-      that bridge product and market — acquisition tooling, analytics pipelines, and the plumbing
-      that makes growth repeatable across distributed teams.
-  - period: "2025"
-    title: "Product Manager"
-    org: "Clever Guide AI × Tison.io"
+      Full-time placement through the Mastercard Foundation Associates Program. I build sales
+      pipelines for early-stage startups in the US, Europe and Africa: lead-finding tools,
+      data enrichment, and scoring that ranks likely buyers.
+  - period: "Jun 2025 – Now"
+    title: "Recruitment Ambassador"
+    org: "Baret Scholars · Nairobi"
     desc: >
-      Led a team of 6 through sprint planning and technical documentation. Collaborated directly
-      with the founder on R&D. The startup reached the Oxbridge AI X Challenge semifinals.
-  - period: "2024 – 2025"
-    title: "Production Intern"
-    org: "Baret Scholars · Global"
+      Presented the fellowship at Nairobi schools and career fairs and followed up with families.
+      Two students enrolled ($120,000 in tuition).
+  - period: "Jun – Oct 2025"
+    title: "Associate Product Manager (part-time)"
+    org: "CleverGuide"
     desc: >
-      Supported program logistics coordinating 300+ speakers across 7 countries. Collaborated
-      with an international cohort on problems spanning technology, policy, and culture.
+      Ran sprint planning and wrote technical documentation for a six-person team building an
+      education planner for parents. The team reached the Oxbridge AI X Challenge semifinals.
+  - period: "Sep 2024 – Jun 2025"
+    title: "Fellow"
+    org: "Baret Scholars · seven countries"
+    desc: >
+      Merit scholarship ($90,000) for a gap-year fellowship in the US, Brazil, Italy, Morocco,
+      Rwanda, Nepal and China. Briefed and hosted the local leaders who spoke to our cohort,
+      and moderated the panels where fellows questioned them.
   - period: "2024"
-    title: "Blockchain Dev Intern"
+    title: "Blockchain Developer Intern"
     org: "Birble AI"
     desc: >
-      Designed and shipped a smart contract generator for non-technical users. Applied Solidity
-      best practices to ensure compliance with Ethereum standards throughout.
+      Worked on a smart contract generator that turns plain-language requests into Solidity,
+      restricted to known-safe patterns.
   - period: "2024"
-    title: "AI Dev Intern"
+    title: "AI Developer Intern"
     org: "Fitcheck AI × Tison.io"
     desc: >
-      Engineered a TensorFlow model to extract body measurements from customer images and videos.
-      Integrated with retailer APIs to reduce size-related product returns.
-  - period: "2023 – 2024"
-    title: "Blockchain Dev Intern Team Lead"
-    org: "Tally XYZ"
+      Built a TensorFlow model that estimates body measurements from customer photos and videos,
+      connected to retailer APIs to cut size-related returns.
+  - period: "Sep 2023 – Aug 2024"
+    title: "Blockchain Developer Intern; Intern Team Lead"
+    org: "Tally (New York)"
     desc: >
-      Directed a team of four interns to build a notifications manager web app, boosting user
-      engagement by 40%. Built backend architectures using GraphQL and Apollo. Reported to the CTO.
+      Led four interns building a GraphQL API that alerts DAO members to new proposals by email
+      and forum. Voting on proposals rose 40% after launch. Reported to the CTO.
 
 resume_download_url: "/resume/Denis_K_Mwangangi_Resume.pdf"
 resume_updated: "April 2026"
@@ -139,9 +157,6 @@ websites_links:
   - label: "Twitter / X"
     url: "https://x.com/byDenisM"
     note: "*@byDenisM* — unfiltered thinking"
-  - label: "Substack"
-    url: "https://denismwangangi.substack.com/subscribe"
-    note: "monthly newsletter, irregular cadence"
   - label: "Watercolor sketches"
     url: "/watercolor"
     note: "a small, ongoing visual practice"
@@ -151,7 +166,7 @@ websites_links:
 
 # ── USES THIS ─────────────────────────────────────────────────────────────
 uses_summary: >
-  Mostly FLOSS software, a text editor, a quiet room, and good headphones.
+  Plain-text files, a text editor, a quiet room, and good headphones.
   This site is built with [Hugo](https://gohugo.io), version-controlled in git,
   set in Charter (body) and Cooper Hewitt (headings) — both chosen for longevity over novelty.
 
@@ -241,20 +256,23 @@ mangu_para_2: >
   kind is where you find out what kind of person you are.
 
 mangu_para_3: >
-  More significant, in retrospect, was my time as **co-chair of the Welfare Society**. My co-founder
-  and I raised **$30,000** over three years to cover tuition fees for over 50 students from low-income
-  backgrounds. We ran fundraising drives, made direct asks of donors and alumni, and kept meticulous
-  records so that every shilling was accounted for. It was the first time I built something that mattered
-  to people who were not me — and the first time I understood the difference between organizing *for*
-  people and organizing *with* them. That distinction has shaped how I think about product work more
+  More significant, in retrospect, was my time as **co-chair of the Welfare Society**. Classmates
+  were being sent home over unpaid fees, and the society's canteen was losing money. A friend and I
+  moved over from the entrepreneurship club to turn it around with what we had: leftover supplies
+  sold by word of mouth, then mandazis from the school cooks, until the school gave us a space and
+  student volunteers ran it. Over three years the canteen paid about **$30,000** in fees for more
+  than 50 students, and none of them had to work for it or be named. It still runs under the
+  students we handed it to. It was the first time I built something that mattered to people who
+  were not me — and the first time I understood the difference between organizing *for* people
+  and organizing *with* them. That distinction has shaped how I think about product work more
   than almost anything else I have done since.
 
 mangu_para_4: >
-  I left Mang'u with a **KCSE Mean Grade of A** — 81 points, placing me in the top 0.03% nationally.
-  I mention this not to perform credentials but because it remains the clearest evidence I have that
-  I am capable of sustained effort on things I find genuinely hard. The work ethic from those years
-  is, I think, the most durable thing the school gave me — more durable than any specific piece of
-  knowledge, and far more useful than the uniform.
+  I left Mang'u with a **KCSE mean grade of A** (81 of 84 points), one of 1,146 students in the
+  country to score an A that year. I mention this not to perform credentials but because it remains
+  the clearest evidence I have that I am capable of sustained effort on things I find genuinely
+  hard. The work ethic from those years is, I think, the most durable thing the school gave me,
+  more durable than any specific piece of knowledge, and far more useful than the uniform.
 
 # ── LIFE STAGE: BARET SCHOLARS ────────────────────────────────────────────
 baret_period: "2024–2025"
@@ -268,8 +286,9 @@ baret_intro: >
   I was awarded a **merit scholarship of $90,000**, which I am grateful for and will not pretend otherwise.
 
 baret_para_2: >
-  The fellowship turned out to be one of the more clarifying experiences of my life. We traveled
-  across continents, spent time at universities I had only read about, and found ourselves repeatedly
+  The fellowship turned out to be one of the more clarifying experiences of my life. We lived and
+  studied in seven countries (the US, Brazil, Italy, Morocco, Rwanda, Nepal and China), spent time
+  at universities I had only read about, and found ourselves repeatedly
   in rooms full of people who had thought deeply about problems I was only beginning to understand.
   The most valuable part was not the credential or the travel — it was the intellectual environment:
   a cohort of people who were each genuinely strange in their own specific way and had somehow agreed
@@ -287,10 +306,8 @@ baret_para_3: >
 fragile_world_kicker: "Open Beta · Built with Baret friends"
 fragile_world_title: "The Fragile World"
 fragile_world_body: >
-  *The Fragile World* is a game I have been building with friends from Baret Scholars.
-  It is currently in open beta — playable now. It is the kind of project that emerges from
-  a particular kind of friendship: the kind where you are not afraid to work on something
-  serious together, and where the ambition of the thing keeps surprising you as you build it.
+  *The Fragile World* is a strategy game I co-designed with two fellows from my Baret year,
+  from China and Palestine. It has a printed rulebook and a web version, now in open beta.
   I cannot describe it better than the site does, so I will just say: go play it.
 fragile_world_url: "https://www.thefragile.world/"
 fragile_world_url_label: "Play the open beta →"
@@ -309,11 +326,11 @@ gallery:
     alt: "Film set — halftone photograph"
     caption: "Film set · on location"
   - placeholder: "Baret · 2024–25"
-    caption: "Fellowship year · replace with iCloud URL"
+    caption: "Fellowship year"
   - placeholder: "Nairobi · 2024"
-    caption: "City frame · replace with iCloud URL"
+    caption: "City frame"
   - placeholder: "Mang'u · 2022"
-    caption: "Graduation · replace with iCloud URL"
+    caption: "Graduation"
 
 # ── VALUES & FUN FACTS ────────────────────────────────────────────────────
 values:
@@ -350,9 +367,6 @@ contact_cards:
   - type: "Twitter / X"
     url: "https://x.com/byDenisM"
     display: "@byDenisM"
-  - type: "Substack"
-    url: "https://denismwangangi.substack.com/subscribe"
-    display: "Subscribe to the newsletter"
 
 contact_cta_url: "mailto:dennomwangs1978@gmail.com"
 contact_cta_label: "Write me an email"

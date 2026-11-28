@@ -123,6 +123,10 @@
       <p>{{ . | markdownify | safeHTML }}</p>
       {{ end }}
 
+      {{ with $p.work_para_3b }}
+      <p>{{ . | markdownify | safeHTML }}</p>
+      {{ end }}
+
       {{ with $p.work_para_4 }}
       <p>{{ . | markdownify | safeHTML }}</p>
       {{ end }}

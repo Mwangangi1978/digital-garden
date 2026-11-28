@@ -1,17 +1,17 @@
 ---
 title: "Working with Tally"
 date: 2024-09-10T09:00:00+03:00
-lastmod: 2024-09-10T09:00:00+03:00
-status: published
+lastmod: 2026-11-28T09:00:00+03:00
+status: complete
 category: product
 image: "/images/projects/tally.png"
 ---
 
 ## Overview
 
-[Tally](https://tally.xyz) is a foundational platform for building forms and managing decentralized autonomous organization (DAO) governance.
+Tally (tally.xyz) was a New York company whose app DAOs used to run proposals and votes. More than 500 DAOs, including Uniswap and Arbitrum, governed through it. From September 2023 to August 2024 I was a blockchain developer intern there, leading a team of four interns and reporting to the CTO.
 
-*Note: Tally recently announced they are [shutting down and pivoting to Cactus](https://newsletter.tally.xyz/p/tally-is-shutting-down)—a new smart contract and protocol deployment tool. You can read more about [the strategic turn to Cactus here](https://scopelift.co/blog/tally-is-now-cactus). This case study covers my core development work with the Tally team prior to this pivot.*
+*Note: Tally [announced](https://newsletter.tally.xyz/p/tally-is-shutting-down) in March 2026 that it was shutting down. ScopeLift now runs its governance app under the name Cactus. This page covers my work before that.*
 
 ## Demo
 
@@ -21,19 +21,18 @@ image: "/images/projects/tally.png"
 
 ## The problem
 
-In the decentralized governance space, user trust is paramount. Operating effectively requires highly reliable workflows where users have absolute clarity on system states and alerts. The team needed someone who could translate fuzzy product requirements into shipped, secure features that real DAOs could rely on.
+A DAO only works if members vote. Proposals were posted on Tally, but members spent their time in email and on DAO forums like Discourse. The notifications were meant to bring each new proposal to where members already were.
 
 ## What I did
 
-- **Notifications Manager:** Built and shipped the Tally Notifications Manager, handling complex state management and error handling to bring clarity to governance alerts.
-- **End-to-End Integration:** Navigated the full stack, linking underlying data models to the front-end user interface while actively collaborating within the TallyTeam GitHub repositories.
-- **Ecosystem Engagement:** Engaged directly with on-chain governance by analyzing and voting on various DAO proposals to better understand the user experience.
-- **Prototyping & Analytics:** Utilized Tally's robust form infrastructure to build prototypes for my own projects (like "ThinkAgain"), actively configuring webhooks and hidden fields to capture structured data for attribution systems.
+- **Notifications API:** Led four interns building a GraphQL API that sends new proposals to members by email and posts them to the DAO's Discourse forum, including what happens when a delivery fails.
+- **Front end:** Connected the data models to the React interface.
+- **Using the product:** Voted on DAO proposals myself to see what members see.
 
 ## Outcome
 
-The Notifications Manager successfully streamlined communication workflows and enhanced user trust in the platform's governance operations. The engagement deepened my technical expertise in Web3 infrastructure and allowed me to build highly measurable, automated systems.
+Voting on proposals rose 40% after the notifications launched. The lesson that stayed with me was about incentives more than code: smaller DAOs, where each member had more at stake, voted more than large ones.
 
 ## Stack
 
-GraphQL, React, and Chakra UI, with a custom JWT-based authentication process we built ourselves. Plus the Web3 stack, GitHub, and webhooks.
+GraphQL and Apollo, React and Chakra UI, with a JWT-based login we built ourselves.
