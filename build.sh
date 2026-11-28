@@ -14,7 +14,8 @@ main() {
     echo "Hugo ${HUGO_VERSION} not found in PATH. Installing Hugo ${HUGO_VERSION}..."
     mkdir -p "${HOME}/.local" "${HOME}/.local/hugo"
     TMP_DIR="$(mktemp -d)"
-    trap 'rm -rf "${TMP_DIR}"' EXIT
+    # Expand now: TMP_DIR is local to main() and gone by the time the EXIT trap runs.
+    trap "rm -rf -- '${TMP_DIR}'" EXIT
 
     curl -fsSL -o "${TMP_DIR}/hugo.tar.gz" \
       "https://github.com/gohugoio/hugo/releases/download/v${HUGO_VERSION}/hugo_extended_${HUGO_VERSION}_linux-amd64.tar.gz"
